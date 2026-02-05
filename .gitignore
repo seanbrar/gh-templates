@@ -1,0 +1,18 @@
+# System
+.DS_Store
+__pycache__
+
+# Environment
+.venv
+.ruff_cache
+.env
+
+# Data (reproducible via pipeline)
+data*
+
+# Development artifacts
+notes.md
+query_backups_ignore/
+scripts/
+query_backups/
+graphql_api_subset.md
